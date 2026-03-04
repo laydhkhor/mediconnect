@@ -1,0 +1,5 @@
+{
+  "name": "MediConnect - Digital Clinic",
+  "description": "A modern patient-focused healthcare booking and consultation app with AI-guided assistance, real-time scheduling, and digital prescription management.",
+  "requestFramePermissions": ["geolocation"]
+}
